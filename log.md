@@ -40,7 +40,7 @@
 
 - tuff.
 
-## 2026-12-02
+## 2026-12-01
 
 - tailung will return.
 
