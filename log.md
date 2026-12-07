@@ -40,8 +40,14 @@
 
 - tuff.
 
-## 2026-12-25
+## 2026-12-02
 
 - tailung will return.
 
 - i will soon be consistent after this light issues.
+
+## 2026-12-07
+
+- monday class.
+
+- and learning more about git hub and git.
