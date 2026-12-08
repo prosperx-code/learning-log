@@ -51,3 +51,9 @@
 - monday class.
 
 - and learning more about git hub and git.
+
+## 2026-12-08
+
+- well well well
+
+-still learning github.
